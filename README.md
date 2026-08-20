@@ -1,3 +1,5 @@
+
+
 # mamejs - Run classics arcade games in your Browser
 
 Work In Progress, Demo coming soon !
@@ -30,10 +32,11 @@ Then go to the `mamejs` folder, and you can start build your first emulator. For
     ./mame-compiler.sh cps1,cps2,segas16a,segas16b
 
 First build will take a long time, due to the fetch of the docker image `ybootin/mamejs-compiler` from docker hub.
-When everything is finished, it should have build 2 files :
+When everything is finished, it should have build 3 files :
 
     dist/mame.js     --> the main emulator, uncompressed
     dist/mame.js.gz  --> the emulator gzip
+    dist/mame.js.mem --> the emulator memory image
 
 Now you can use the mame emulator with the mamejs app !
 
@@ -57,4 +60,3 @@ This can take a while, emscripten compilation take a long time
 
 
 your help is greatly appreciated !
-
